@@ -36,7 +36,7 @@
   "checked": "2026-12-16",
   "note": "продавцов: 5",
   "last_ok": "2026-12-16",
-  "price": 810703,
+  "price": 807089,
   "avail": true
  },
  "iphone18pro-512|iSpace": {
@@ -45,7 +45,7 @@
   "note": "заголовок страницы",
   "last_ok": "2026-12-16",
   "price": 993990,
-  "avail": false
+  "avail": true
  },
  "iphone18pro-512|Sulpak": {
   "state": "ok",
@@ -61,7 +61,7 @@
   "note": "заголовок страницы",
   "last_ok": "2026-12-16",
   "price": 1275990,
-  "avail": false
+  "avail": true
  },
  "iphone18pro-1tb|Sulpak": {
   "state": "ok",
@@ -93,7 +93,7 @@
   "note": "заголовок страницы",
   "last_ok": "2026-12-16",
   "price": 909990,
-  "avail": false
+  "avail": true
  },
  "iphone18promax-256|Sulpak": {
   "state": "ok",
@@ -184,9 +184,9 @@
   "avail": false
  },
  "iphoneduo-2tb|Sulpak": {
-  "state": "ok",
+  "state": "no_data",
   "checked": "2026-12-16",
-  "note": "разметка страницы",
+  "note": "цена на странице не найдена",
   "last_ok": "2026-12-16",
   "price": 2273990,
   "avail": false
