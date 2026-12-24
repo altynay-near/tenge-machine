@@ -1,15 +1,15 @@
 {
  "iphone18pro-256|iSpace": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "заголовок страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 849990,
   "avail": true
  },
  "iphone18pro-256|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 849990,
@@ -17,7 +17,7 @@
  },
  "iphone18pro-256|Mechta": {
   "state": "no_data",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "ссылка на карточку не указана",
   "last_ok": null,
   "price": null,
@@ -25,31 +25,31 @@
  },
  "iphone18pro-256|Technodom": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "разметка страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 849990,
   "avail": false
  },
  "iphone18pro-256|Kaspi": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "продавцов: 5",
-  "last_ok": "2026-12-23",
-  "price": 833496,
+  "last_ok": "2026-12-24",
+  "price": 807454,
   "avail": true
  },
  "iphone18pro-512|iSpace": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "заголовок страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 993990,
   "avail": false
  },
  "iphone18pro-512|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 993990,
@@ -57,15 +57,15 @@
  },
  "iphone18pro-1tb|iSpace": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "заголовок страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 1275990,
   "avail": true
  },
  "iphone18pro-1tb|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 1275990,
@@ -73,15 +73,15 @@
  },
  "iphone18pro-2tb|iSpace": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "заголовок страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 1698990,
   "avail": false
  },
  "iphone18pro-2tb|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 1698990,
@@ -89,15 +89,15 @@
  },
  "iphone18promax-256|iSpace": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "заголовок страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 909990,
   "avail": true
  },
  "iphone18promax-256|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 909990,
@@ -105,15 +105,15 @@
  },
  "iphone18promax-512|iSpace": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "заголовок страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 1063990,
   "avail": false
  },
  "iphone18promax-512|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 1063990,
@@ -121,15 +121,15 @@
  },
  "iphone18promax-1tb|iSpace": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "заголовок страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 1345990,
   "avail": false
  },
  "iphone18promax-1tb|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 1345990,
@@ -137,23 +137,23 @@
  },
  "iphone18promax-2tb|iSpace": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "заголовок страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 1769990,
   "avail": false
  },
  "iphoneduo-256|iSpace": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "заголовок страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 1399990,
   "avail": false
  },
  "iphoneduo-256|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 1399990,
@@ -161,31 +161,31 @@
  },
  "iphoneduo-512|iSpace": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "заголовок страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 1564990,
   "avail": false
  },
  "iphoneduo-1tb|iSpace": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "заголовок страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 1847990,
   "avail": false
  },
  "iphoneduo-2tb|iSpace": {
   "state": "ok",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "заголовок страницы",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "price": 2273990,
   "avail": false
  },
  "iphoneduo-2tb|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-16",
   "price": 2273990,
@@ -193,7 +193,7 @@
  },
  "iphone17-256|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 589990,
@@ -201,7 +201,7 @@
  },
  "iphone17pro-256|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 734990,
@@ -209,7 +209,7 @@
  },
  "iphone17promax-256|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 779990,
@@ -217,7 +217,7 @@
  },
  "galaxys26ultra-256|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 699890,
@@ -225,7 +225,7 @@
  },
  "galaxys26-256|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 499890,
@@ -233,7 +233,7 @@
  },
  "galaxyzfold8-512|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 1069890,
@@ -241,7 +241,7 @@
  },
  "galaxyzflip8-256|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 639890,
@@ -249,7 +249,7 @@
  },
  "galaxya57-256|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 279890,
@@ -257,7 +257,7 @@
  },
  "galaxya17-128|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 139890,
@@ -265,7 +265,7 @@
  },
  "pura80pro-256|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 419890,
@@ -273,7 +273,7 @@
  },
  "pura80ultra-512|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 529890,
@@ -281,7 +281,7 @@
  },
  "mate80pro-512|Sulpak": {
   "state": "site_down",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "note": "сайт не ответил",
   "last_ok": "2026-12-18",
   "price": 436090,
